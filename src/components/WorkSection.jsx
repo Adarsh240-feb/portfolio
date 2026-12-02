@@ -17,7 +17,7 @@ const BrainTumorMockup = () => (
         <div className="absolute inset-1.5 sm:inset-2 rounded-full border border-dashed border-white/20" />
       </div>
       <div className="space-y-1.5 sm:space-y-2 text-[10px] sm:text-xs font-mono min-w-0">
-        <div className="text-lime font-bold truncate">LOCALIZATION: ACTIVE</div>
+        <div className="text-lime font-bold truncate">ACC: 94.2% // DICE: 0.8633</div>
         <div className="text-white/75 truncate">PIPELINE: TENSORFLOW + OPENCV</div>
         <div className="text-white/55 truncate">UI: NEXT.JS + MONGODB</div>
       </div>

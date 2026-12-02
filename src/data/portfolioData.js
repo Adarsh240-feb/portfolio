@@ -160,11 +160,11 @@ export const PROJECTS = [
     color: 'pink',
     image: '/images/optimized/wikicommons-collage-studio.webp',
     summary:
-      'Browser-based image editing & collage studio for Wikimedia Commons with custom layouts, non-destructive color grading, and attribution exports.',
-    tags: ['JavaScript', 'Canvas API', 'Wikimedia Commons', 'Toolforge'],
+      'Browser-based image editor on Wikimedia Toolforge with 8 collage layouts, 4K PNG/JPEG/WebP exports, automated attribution manifests, and editable save/load.',
+    tags: ['JavaScript', 'Canvas API', 'Wikimedia Commons API', 'Toolforge'],
     github: 'https://github.com/Adarsh240-feb/WikiCommonCollageStudio',
     live: 'https://wikicommons-collage-studio.toolforge.org/',
-    impact: 'Client-side Canvas engine',
+    impact: '4K exports & Commons API',
   },
   {
     id: 'brain-tumor-detection',
@@ -173,11 +173,11 @@ export const PROJECTS = [
     color: 'black',
     image: null, // Uses crisp built-in MRI Grad-CAM UI mockup
     summary:
-      'FastAPI backend serving EfficientNet-B3 MRI classification and Grad-CAM explainable tumor localization heatmaps to a Next.js frontend.',
+      'FastAPI backend with Next.js frontend for MRI classification, segmentation, and Grad-CAM tumor localization — 94.2% accuracy (EfficientNetB3) & 0.8633 Dice score.',
     tags: ['Python', 'FastAPI', 'TensorFlow', 'OpenCV', 'Next.js', 'MongoDB'],
     github: 'https://github.com/Adarsh240-feb',
     live: null,
-    impact: 'B.Tech Major Project',
+    impact: '94.2% acc · 0.8633 Dice',
   },
 ];
 
