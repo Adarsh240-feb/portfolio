@@ -11,7 +11,7 @@ const Projects = () => {
       image: '/images/uit.png',
       tags: ['PHP', 'HTML', 'CSS', 'MySQL'],
       github: 'https://github.com/Adarsh240-feb/UIT-MAP',
-      demo: 'https://uitmap.com/',
+      demo: 'https://uitmap.hridyesh.com/',
       gradient: 'from-blue-500 to-purple-600',
     },
         {
