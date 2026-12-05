@@ -7,6 +7,7 @@ const NAV_ITEMS = [
   { label: 'Work', target: '#work' },
   { label: 'About', target: '#about' },
   { label: 'Process', target: '#process' },
+  { label: 'Open Source', href: 'https://opensource.adarshk.me/' },
   { label: 'Contact', target: '#contact' },
 ];
 
@@ -78,13 +79,25 @@ const Navbar = () => {
           <ul className="flex items-center gap-7 text-[15px] font-medium text-ink/80">
             {NAV_ITEMS.map((item) => (
               <li key={item.label}>
-                <a
-                  href={item.target}
-                  onClick={(e) => handleNavClick(e, item.target)}
-                  className="hover:text-ink transition-colors relative py-1 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-[2px] after:bg-ink after:transition-all hover:after:w-full"
-                >
-                  {item.label}
-                </a>
+                {item.href ? (
+                  <a
+                    href={item.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 hover:text-ink transition-colors relative py-1 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-[2px] after:bg-ink after:transition-all hover:after:w-full"
+                  >
+                    <span>{item.label}</span>
+                    <ArrowUpRight className="w-3.5 h-3.5 opacity-70" aria-hidden="true" />
+                  </a>
+                ) : (
+                  <a
+                    href={item.target}
+                    onClick={(e) => handleNavClick(e, item.target)}
+                    className="hover:text-ink transition-colors relative py-1 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 after:h-[2px] after:bg-ink after:transition-all hover:after:w-full"
+                  >
+                    {item.label}
+                  </a>
+                )}
               </li>
             ))}
           </ul>
@@ -126,13 +139,26 @@ const Navbar = () => {
           <ul className="flex flex-col gap-3">
             {NAV_ITEMS.map((item) => (
               <li key={item.label}>
-                <a
-                  href={item.target}
-                  onClick={(e) => handleNavClick(e, item.target)}
-                  className="block py-2 text-lg font-semibold text-ink border-b border-ink/5"
-                >
-                  {item.label}
-                </a>
+                {item.href ? (
+                  <a
+                    href={item.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => setMobileOpen(false)}
+                    className="flex items-center justify-between py-2 text-lg font-semibold text-ink border-b border-ink/5"
+                  >
+                    <span>{item.label}</span>
+                    <ArrowUpRight className="w-4 h-4 opacity-70" aria-hidden="true" />
+                  </a>
+                ) : (
+                  <a
+                    href={item.target}
+                    onClick={(e) => handleNavClick(e, item.target)}
+                    className="block py-2 text-lg font-semibold text-ink border-b border-ink/5"
+                  >
+                    {item.label}
+                  </a>
+                )}
               </li>
             ))}
             <li className="pt-2">

@@ -156,7 +156,7 @@ export const PROJECTS = [
   {
     id: 'commons-collage-studio',
     title: 'Commons Collage Studio',
-    category: 'Creative Tool',
+    category: 'Open Source',
     color: 'pink',
     image: '/images/optimized/wikicommons-collage-studio.webp',
     summary:
